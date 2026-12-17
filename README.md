@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Yang Qile · 杨其乐</h1>
 
 <p align="center">
-  <b>Web &amp; Android Developer</b> · Changsha, China<br/>
+  <b>Web &amp; Android Developer</b><br/>
   Offline-first apps with React · TypeScript · Express · Capacitor
 </p>
 
@@ -11,16 +11,15 @@
   <a href="https://github.com/Yql4886/jiwei/actions/workflows/ci.yml"><img src="https://github.com/Yql4886/jiwei/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
 </p>
 
-> 我关注**离线优先**的 Web 与移动端应用：把工程做小、做稳，并用可复现的数字证明它。
+> 把 Web 应用做成离线可用、能装进口袋的移动端产品。
 
-## 关于我 · About
+## 简介 · About
 
-- 软件技术专业（大专，2023 届），**3 年社会工作经历**：印刷学徒、酒店包厢服务、安保、手机代工厂 SMT 产线操作工。
-- 2026 年上半年在宁乡大地华学习 **AutoCAD 与柜柜拆单**；同年 10 月起独立开发 **积微（jiwei）**，架构、前端、后端、Android 打包与测试全部自己做。
-- 两条工作原则：**先量再改**——每个结论都有可复现的数据（[benchmarks](https://github.com/Yql4886/jiwei/blob/main/docs/benchmarks.md)）；**把取舍写下来**——关键设计都留了 ADR（[docs/adr](https://github.com/Yql4886/jiwei/tree/main/docs/adr)）。
-- 目前开放 **Web 前端 / 全栈 / 移动端** 全职机会（长沙）。
+- 独立开发者，专注 **Web / Android**：React + TypeScript 做界面，Express + PGlite 做数据层，Capacitor 打包 Android。
+- 关注 **离线优先、本地数据、跨端复用、WebView 性能与稳定性** 这几个方向。
+- 工程上相信两件事：**先量再改**——每个结论都用可复现的数据支撑（[benchmarks](https://github.com/Yql4886/jiwei/blob/main/docs/benchmarks.md)）；**把取舍写下来**——关键设计都留了 ADR（[docs/adr](https://github.com/Yql4886/jiwei/tree/main/docs/adr)）。
 
-*Short version (EN): I'm a self-taught developer from Changsha. After three years in printing, hospitality, security and SMT manufacturing, I moved into software in 2026. I now design, build and ship offline-first Web/Android apps — and I document every trade-off with numbers.*
+*Short version (EN): Web & Android developer focused on offline-first products. I build with React, TypeScript, Express, PGlite and Capacitor — and I back every design decision with measurable data and written trade-offs.*
 
 ## 精选项目 · Featured project
 
@@ -69,7 +68,6 @@
 ![Capacitor](https://img.shields.io/badge/Capacitor%208-119EFF?style=flat-square&logo=capacitor&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51937?style=flat-square&logo=autodesk&logoColor=white)
 
 ## 联系 · Contact
 
